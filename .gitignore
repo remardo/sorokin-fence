@@ -3,3 +3,6 @@ dist/
 qa/
 .env*
 !.env.example
+
+!public/blog/
+!public/blog/**
