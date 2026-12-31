@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fence.sorokintech.ru/sitemap.xml
